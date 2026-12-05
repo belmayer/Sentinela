@@ -1,0 +1,13 @@
+{
+    "arquivo_historico": "dados/historico.txt",
+    "arquivo_consultas": "dados/consultas.txt",
+    "arquivo_banco": "dados/historico.db",
+    "arquivo_saida": "dados/resultado_consultas_A.txt",
+    "arquivo_relatorio": "dados/relatorio_A.txt",
+    "quantidade_esperada": 2000000,
+    "taxa_falsos_positivos": 0.05,
+    "quantidade_consultas": 500000,
+    "proporcao_conhecidos": 0.5,
+    "semente": 42
+  }
+  

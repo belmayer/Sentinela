@@ -1,0 +1,19 @@
+RELATÓRIO DE EXECUÇÃO
+
+Quantidade esperada (n): 2000000
+Taxa de falsos positivos configurada (p): 5.000%
+Tamanho do vetor (m): 12470449 bits
+Funções de hash (k): 4
+
+Memória do Bloom Filter: 1558807 bytes (1.49 MB)
+Tamanho do arquivo de histórico: 26000000 bytes (24.80 MB)
+Ids do histórico inseridos: 2000000
+Tempo de carregamento do histórico: 6.98 s
+Tempo das consultas: 7.19 s
+
+Consultas processadas: 500000
+Verificações dispensadas: 238010
+Verificações definitivas: 261990
+Encontrados no banco: 249576
+Alarmes falsos: 12414
+Taxa observada de falsos positivos: 4.957%
